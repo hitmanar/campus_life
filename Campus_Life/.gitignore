@@ -1,0 +1,25 @@
+# Misc
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+
+# Android
+android/local.properties
+android/.gradle
+
+# iOS
+ios/.generated/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_assets/
+
+# Exceptions (fichiers sensibles à ne pas commiter si le repo est public)
+# android/app/google-services.json
+# lib/firebase_options.dart
